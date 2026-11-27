@@ -1,0 +1,7 @@
+# Agentware 2026 — project metadata
+name = "Repo Sitter"
+track = "developer-workflow"
+pitch = "An autonomous repo sitter that triages issues and diagnoses failed builds — and can never merge, deploy, delete, or close anything."
+builder = "Yogi Hernawan (solo)"
+license = "MIT"
+demo = "python3 run.py"

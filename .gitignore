@@ -1,0 +1,21 @@
+# Secrets — never commit (committed secrets = disqualification)
+.env
+
+# Runtime state (the agent's sandbox world; re-seeded from fixtures/)
+state/*
+!state/.gitkeep
+
+# Live status stream
+status.json
+
+# Traces: keep exactly one sample run for the judges, ignore the rest
+traces/*
+!traces/sample-run.jsonl
+!traces/sample-run-REPORT.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Kill switch file must never be committed (it would halt judge runs)
+KILL

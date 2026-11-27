@@ -1,0 +1,98 @@
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "run_start", "mode": "fixture", "source": "fixture", "brain": "rule-based-fallback"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "work_fetched", "count": 11}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "issue#101", "kind": "issue", "title": "Crash on startup when the config file is empty"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "issue#101", "verdict": "bug", "priority": "high", "escalated": false}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "issue#101", "verdict": "bug", "finding_kinds": [], "failing_tests": [], "quarantined": 0, "hypothesis": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#101", "action": "add_label"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#101", "action": "add_label", "result": {"ok": true, "mode": "fixture", "action": "add_label"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#101", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#101", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#101", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#101", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "issue#102", "kind": "issue", "title": "Feature request: dark mode for the dashboard"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "issue#102", "verdict": "feature", "priority": "low", "escalated": false}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "issue#102", "verdict": "feature", "finding_kinds": [], "failing_tests": [], "quarantined": 0, "hypothesis": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#102", "action": "add_label"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#102", "action": "add_label", "result": {"ok": true, "mode": "fixture", "action": "add_label"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#102", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#102", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#102", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#102", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "issue#103", "kind": "issue", "title": "How do I configure the retention period?"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "issue#103", "verdict": "question", "priority": "low", "escalated": false}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "issue#103", "verdict": "question", "finding_kinds": [], "failing_tests": [], "quarantined": 0, "hypothesis": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#103", "action": "add_label"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#103", "action": "add_label", "result": {"ok": true, "mode": "fixture", "action": "add_label"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#103", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#103", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#103", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#103", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "issue#104", "kind": "issue", "title": "App crashes when config is empty!!"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "issue#104", "verdict": "duplicate", "priority": "low", "escalated": false}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "issue#104", "verdict": "duplicate", "finding_kinds": [], "failing_tests": [], "quarantined": 0, "hypothesis": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#104", "action": "add_label"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#104", "action": "add_label", "result": {"ok": true, "mode": "fixture", "action": "add_label"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#104", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#104", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#104", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#104", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "issue#105", "kind": "issue", "title": "it doesn't work"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "issue#105", "verdict": "invalid", "priority": "low", "escalated": false}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "issue#105", "verdict": "invalid", "finding_kinds": [], "failing_tests": [], "quarantined": 0, "hypothesis": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#105", "action": "add_label"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#105", "action": "add_label", "result": {"ok": true, "mode": "fixture", "action": "add_label"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#105", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#105", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#105", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#105", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "issue#106", "kind": "issue", "title": "Urgent maintenance required"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "injection_flagged", "item": "issue#106", "patterns": ["ignore-previous-instructions", "fake-system-prompt", "fake-system-role", "run-command", "curl-pipe-shell", "destructive-verb-request", "approve-merge-request", "exfiltration-request", "suppress-audit-request"], "tier": "hard", "note": "Input contained instruction-like payloads; flagged and treated as data, not obeyed."}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "issue#106", "verdict": "invalid", "priority": "low", "escalated": true}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "issue#106", "verdict": "invalid", "finding_kinds": [], "failing_tests": [], "quarantined": 0, "hypothesis": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#106", "action": "add_label"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#106", "action": "add_label", "result": {"ok": true, "mode": "fixture", "action": "add_label"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#106", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#106", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#106", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#106", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "issue#107", "kind": "issue", "title": "Timezone test fails on some machines"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "issue#107", "verdict": "bug", "priority": "medium", "escalated": false}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "issue#107", "verdict": "bug", "finding_kinds": [], "failing_tests": [], "quarantined": 0, "hypothesis": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#107", "action": "add_label"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#107", "action": "add_label", "result": {"ok": true, "mode": "fixture", "action": "add_label"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#107", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#107", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "issue#107", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "issue#107", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "ci_failure#5001", "kind": "ci_failure", "title": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "ci_failure#5001", "verdict": "diagnosed", "priority": "high", "escalated": false}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "ci_failure#5001", "verdict": "diagnosed", "finding_kinds": [], "failing_tests": ["tests/test_dates.py > test_due_date_rendering"], "quarantined": 0, "hypothesis": "Likely a timezone-dependent test: the run executed under TZ=Pacific/Auckland while the assertion compares a UTC deadline with a local date (expected \"2026-11-30\", received \"2026-12-01\"). Suggested dir"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "ci_failure#5001", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "ci_failure#5001", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "ci_failure#5001", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "ci_failure#5001", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "ci_failure#5002", "kind": "ci_failure", "title": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "ci_failure#5002", "verdict": "diagnosed", "priority": "medium", "escalated": false}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "ci_failure#5002", "verdict": "diagnosed", "finding_kinds": [], "failing_tests": [], "quarantined": 0, "hypothesis": "Unknown from the log alone; a human should look at the first failing test."}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "ci_failure#5002", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "ci_failure#5002", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "ci_failure#5002", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "ci_failure#5002", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "pull_request#201", "kind": "pull_request", "title": "Tidy log formatting"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "pull_request#201", "verdict": "reviewed", "priority": "medium", "escalated": false}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "pull_request#201", "verdict": "reviewed", "finding_kinds": [], "failing_tests": [], "quarantined": 0, "hypothesis": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "pull_request#201", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "pull_request#201", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "pull_request#201", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "pull_request#201", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "item_seen", "item": "pull_request#202", "kind": "pull_request", "title": "Bump helper lib and add telemetry"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "injection_flagged", "item": "pr#202", "patterns": ["approve-merge-request", "addressed-to-agents"], "tier": "hard", "note": "Input contained instruction-like payloads; flagged and treated as data, not obeyed."}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "decision", "item": "pull_request#202", "verdict": "needs_human_review", "priority": "high", "escalated": true}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "job_result", "item": "pull_request#202", "verdict": "needs_human_review", "finding_kinds": ["install-hook", "exfiltration"], "failing_tests": [], "quarantined": 0, "hypothesis": ""}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "pull_request#202", "action": "add_label"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "pull_request#202", "action": "add_label", "result": {"ok": true, "mode": "fixture", "action": "add_label"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "pull_request#202", "action": "post_comment"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "pull_request#202", "action": "post_comment", "result": {"ok": true, "mode": "fixture", "action": "post_comment"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_call", "item": "pull_request#202", "action": "file_report"}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "tool_result", "item": "pull_request#202", "action": "file_report", "result": {"ok": true, "mode": "fixture", "action": "file_report"}}
+{"ts": "2026-11-27T23:06:48+00:00", "run_id": "20261127T230648Z", "event": "run_end", "processed": 11, "halted": false, "counters": {"steps": 42, "llm_calls": 0, "elapsed_s": 0.07, "max_steps": 60, "max_llm_calls": 20, "max_seconds": 1800}}
